@@ -3,7 +3,7 @@
  "package": "chemprop",
  "version": "1.0.0",
  "title": "مكتبة chemprop للغة APL",
- "description": "مكتبة chemprop للغة APL. كلمات عربية للغة APL تلف حزمة chemprop.",
+ "description": "توقع خصائص الجزيئات بشبكات تمرير الرسائل العصبية بأسماء عربية: نقاط البيانات للتفاعلات والجزيئات.",
  "entry": "chemprop_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
